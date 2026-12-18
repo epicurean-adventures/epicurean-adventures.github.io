@@ -4,14 +4,19 @@
         <meta charset="utf-8" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Spencer's Bar: the drinks we've tried, tasted, and photographed." />
+        <meta name="description" content="Spencer's Bar: the cocktails Spencer mixes at home and the drinks we have tried." />
         <meta name="author" content="Spencer and Yunyi" />
         <title>Drinks - Epicurean Adventures</title>
         <link href="css/styles.css" rel="stylesheet" />
         <link href="css/custom.css" rel="stylesheet" />
+        <!-- Spencer's Bar has its own speakeasy look (css/bar.css) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,600&display=swap" rel="stylesheet" />
+        <link href="css/bar.css" rel="stylesheet" />
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
     </head>
-    <body class="sb-nav-fixed">
+    <body class="sb-nav-fixed bar-page">
         <!-- Navbar Placeholder -->
         <div id="navbar-placeholder"></div>
 
@@ -28,8 +33,8 @@
                             <div>
                                 <h1 class="mt-4" data-i18n="drinks.title">Spencer's Bar</h1>
                                 <p class="mb-2" data-i18n="drinks.tagline">
-                                    The house drinks ledger &mdash; beers, spirits, and whatever else
-                                    makes it past the bottle opener. Click a card for photos and tasting notes.
+                                    This is where Spencer mixes his own cocktails and where we keep track
+                                    of the beers, wines and spirits we have tried.
                                 </p>
                             </div>
                             <img src="projects/images/drinks/spencer-bar/sign.webp"
@@ -37,30 +42,47 @@
                                  class="drinks-hero-sign" />
                         </div>
 
-                        <!-- Filter / search controls (chips are built from drinks.json) -->
-                        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
-                            <div class="input-group plants-search">
-                                <span class="input-group-text"><i class="fas fa-search"></i></span>
-                                <input type="text" id="drink-search" class="form-control" placeholder="Search drinks..." data-i18n-placeholder="drinks.search" aria-label="Search drinks" />
-                            </div>
-                            <div id="drink-filters" class="btn-group flex-wrap" role="group" aria-label="Drink categories"></div>
-                            <span id="drink-count" class="text-muted ms-auto small"></span>
-                        </div>
-                        <div id="drink-subfilters" class="btn-group flex-wrap mb-3 d-none" role="group" aria-label="Drink styles"></div>
+                        <!-- Spencer's Creations: his own cocktails take the spotlight (cocktails.json) -->
+                        <section id="creations" class="bar-creations">
+                            <h2 class="bar-section-title" data-i18n="cocktails.title">Spencer's Creations</h2>
+                            <p class="bar-section-sub" data-i18n="cocktails.tagline">
+                                These are the cocktails Spencer mixes at home. Click a card for the photos and the ingredients.
+                            </p>
+                            <div id="cocktails-grid" class="creations-grid"></div>
+                        </section>
 
-                        <div id="loading-message" class="text-center my-5">
-                            <div class="spinner-border text-warning" role="status">
-                                <span class="visually-hidden">Loading...</span>
-                            </div>
-                            <p class="mt-2" data-i18n="drinks.loading">Opening the bar...</p>
-                        </div>
-                        <div id="error-message" class="alert alert-danger d-none" role="alert">
-                            <i class="fas fa-exclamation-triangle me-2"></i>
-                            <span id="error-text"></span>
-                        </div>
+                        <!-- Bar collection: the quieter ledger of bottles and cans (drinks.json) -->
+                        <section id="collection" class="bar-collection">
+                            <h2 class="bar-collection-title" data-i18n="drinks.collection">Bar collection</h2>
+                            <p class="bar-collection-sub" data-i18n="drinks.collectionSub">
+                                These are the bottles and cans we have tried so far. Click a card for photos and tasting notes.
+                            </p>
 
-                        <!-- Drink cards -->
-                        <div id="drinks-grid" class="plants-grid mb-5"></div>
+                            <!-- Filter / search controls (chips are built from drinks.json) -->
+                            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                                <div class="input-group plants-search">
+                                    <span class="input-group-text"><i class="fas fa-search"></i></span>
+                                    <input type="text" id="drink-search" class="form-control" placeholder="Search drinks..." data-i18n-placeholder="drinks.search" aria-label="Search drinks" />
+                                </div>
+                                <div id="drink-filters" class="btn-group flex-wrap" role="group" aria-label="Drink categories"></div>
+                                <span id="drink-count" class="text-muted ms-auto small"></span>
+                            </div>
+                            <div id="drink-subfilters" class="btn-group flex-wrap mb-3 d-none" role="group" aria-label="Drink styles"></div>
+
+                            <div id="loading-message" class="text-center my-5">
+                                <div class="spinner-border text-warning" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
+                                <p class="mt-2" data-i18n="drinks.loading">Opening the bar...</p>
+                            </div>
+                            <div id="error-message" class="alert alert-danger d-none" role="alert">
+                                <i class="fas fa-exclamation-triangle me-2"></i>
+                                <span id="error-text"></span>
+                            </div>
+
+                            <!-- Drink cards -->
+                            <div id="drinks-grid" class="plants-grid collection-grid mb-5"></div>
+                        </section>
                     </div>
                 </main>
                 <!-- Footer Placeholder -->
@@ -84,10 +106,24 @@
             </div>
         </div>
 
+        <!-- Cocktail detail modal -->
+        <div class="modal fade" id="cocktail-modal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="cocktail-modal-title"></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body" id="cocktail-modal-body"></div>
+                </div>
+            </div>
+        </div>
+
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
         <script src="js/i18n.js"></script>
         <script src="js/search.js"></script>
         <script src="js/includes.js"></script>
+        <script src="js/cocktails.js"></script>
         <script src="js/drinks.js"></script>
     </body>
 </html>

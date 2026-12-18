@@ -1,0 +1,548 @@
+/* brewery.css - Spencer's Brewery (kombucha.html) only.
+ *
+ * A standalone page (no site navbar or sidebar) with the feel of a small
+ * market stall. The logo keeps its two bold inks (near-black and orange), and
+ * the page around it stays quiet: the orange is muted wherever it covers a
+ * large area, frames are soft tan lines instead of black, and the ornaments
+ * are the kind a bakery would use (a striped awning with a scalloped edge,
+ * bunting, ribbon headings, a round stamp, cards with a moulding-style frame).
+ */
+
+.brewery-page {
+    --ink: #2b2a2c;            /* text */
+    --text-soft: #6b6558;
+    --accent: #e58a4a;         /* small touches: tags, the "now pouring" pill */
+    --accent-soft: #efb793;    /* large areas: awning stripes, ribbons */
+    --accent-pale: #fae6d6;
+    --accent-deep: #a9541b;    /* accent text */
+    --line: #dccdb4;           /* frames and mouldings */
+    --paper: #fbf5e9;
+    --sticker: #fffdf8;
+    --hand: 'Caveat', 'Kaiti SC', 'STKaiti', 'KaiTi', cursive;
+
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    line-height: 1.5;
+}
+
+.brewery-page *,
+.brewery-page *::before,
+.brewery-page *::after {
+    box-sizing: border-box;
+}
+
+.brewery-page img {
+    max-width: 100%;
+}
+
+.brewery-page .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ─── The booth cover: soft orange and white stripes with a scalloped edge ─ */
+
+.awning {
+    position: relative;
+    height: 62px;
+    margin-bottom: 34px;
+    background: repeating-linear-gradient(90deg, var(--accent-soft) 0 64px, var(--sticker) 64px 128px);
+    border-top: 8px solid #dd9c70;
+    filter: drop-shadow(0 3px 4px rgba(90, 60, 30, 0.16));
+}
+
+/* One half circle under every stripe, in that stripe's color */
+.awning::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 32px;
+    background:
+        radial-gradient(circle at 32px 0, var(--accent-soft) 0 31.5px, transparent 32px),
+        radial-gradient(circle at 96px 0, var(--sticker) 0 31.5px, transparent 32px);
+    background-size: 128px 32px;
+    background-repeat: repeat-x;
+}
+
+/* ─── Top bar: the way back to the main site, and the language switch ────── */
+
+.brewery-topbar {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0.9rem 1.25rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-family: var(--hand);
+    font-size: 1.35rem;
+    font-weight: 600;
+}
+
+.brewery-topbar a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 2px dotted var(--text-soft);
+}
+
+.brewery-topbar a:hover {
+    color: var(--accent-deep);
+    border-bottom-color: var(--accent-deep);
+}
+
+.brewery-lang {
+    font: inherit;
+    color: var(--ink);
+    background: var(--sticker);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0 0.9rem 0.1rem;
+    cursor: pointer;
+}
+
+.brewery-lang:hover {
+    background: var(--accent-pale);
+}
+
+.brewery {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 2.5rem;
+}
+
+/* The dotted rounded border of the printed sticker, in a softer line */
+.sticker {
+    background: var(--sticker);
+    border: 2px dotted #8d8577;
+    border-radius: 26px;
+}
+
+/* ─── Shop sign: the logo on one wide sticker ────────────────────────────── */
+
+.brewery-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem 2rem;
+}
+
+.brewery-logo {
+    width: min(400px, 100%);
+    height: auto;
+    flex-shrink: 0;
+}
+
+.brewery-tagline {
+    font-family: var(--hand);
+    font-size: 2.15rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 0.5rem;
+}
+
+.brewery-blurb {
+    font-size: 1.02rem;
+    line-height: 1.5;
+    max-width: 38ch;
+    margin: 0 0 0.9rem;
+}
+
+.brewery-sofar {
+    display: inline-block;
+    font-family: var(--hand);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 0.05rem 0.9rem 0.15rem;
+    transform: rotate(-2deg);
+}
+
+/* Round stamp on the corner of the sign */
+.brewery-stamp {
+    position: absolute;
+    bottom: -30px;
+    right: 26px;
+    width: 104px;
+    height: 104px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: var(--hand);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--ink);
+    background: var(--accent-pale);
+    border: 2px solid #d9a27c;
+    border-radius: 50%;
+    outline: 1px dashed #d9a27c;
+    outline-offset: -8px;
+    transform: rotate(12deg);
+}
+
+.brewery-stamp span:first-child {
+    font-size: 1.2rem;
+}
+
+.brewery-stamp span:last-child {
+    font-size: 1.45rem;
+    color: var(--accent-deep);
+}
+
+/* ─── Ornaments ──────────────────────────────────────────────────────────── */
+
+/* A string of pennants */
+.bunting {
+    height: 46px;
+    margin: 1.6rem 0 0.2rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='46' viewBox='0 0 180 46'%3E%3Cpath d='M0 4 Q90 26 180 4' fill='none' stroke='%23b9aa90' stroke-width='2'/%3E%3Cpolygon points='18,8 42,12 31,35' fill='%23efb793'/%3E%3Cpolygon points='77,14.5 103,14.5 90,40' fill='%23fffdf8' stroke='%23dccdb4' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpolygon points='138,12 162,8 149,35' fill='%23e3d3b8'/%3E%3C/svg%3E") repeat-x center top;
+}
+
+/* Section heading on a ribbon with notched ends */
+.ribbon-heading {
+    text-align: center;
+    margin: 1.2rem 0 0;
+    line-height: 1;
+}
+
+.ribbon-heading span {
+    display: inline-block;
+    font-family: var(--hand);
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--accent-soft);
+    padding: 0.2rem 2.6rem 0.4rem;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 18px) 50%, 100% 100%, 0 100%, 18px 50%);
+}
+
+/* A small flourish between sections */
+.flourish {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 2.5rem auto 0;
+    max-width: 30rem;
+    color: var(--accent);
+    font-size: 1.7rem;
+    line-height: 1;
+}
+
+.flourish::before,
+.flourish::after {
+    content: '';
+    flex: 1;
+    border-top: 2px dotted var(--line);
+}
+
+/* ─── Photo strip: every photo together, above the lineup ────────────────── */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.1rem 0.85rem;
+    padding: 1.6rem 0.5rem 0.4rem;
+}
+
+/* On a wide screen the photos share one row and shrink to fit it */
+.snapshot {
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 150px;
+    margin: 0;
+    padding: 7px 7px 5px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(60, 45, 25, 0.16);
+    transform: rotate(-1.5deg);
+    transition: transform 0.2s ease;
+}
+
+.snapshot:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.snapshot:hover {
+    transform: rotate(0deg) scale(1.04);
+    z-index: 1;
+}
+
+.snapshot img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.snapshot figcaption {
+    font-family: var(--hand);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.1;
+    padding-top: 0.3rem;
+}
+
+/* Which batch a photo belongs to */
+.snapshot-tag {
+    position: absolute;
+    top: -9px;
+    left: -8px;
+    font-family: var(--hand);
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--ink);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 0 0.55rem 0.05rem;
+    transform: rotate(-6deg);
+}
+
+/* ─── The lineup: one even card per batch ────────────────────────────────── */
+
+.booths {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 1.9rem 6px 0;
+}
+
+/* A plain card with a moulding-style double frame and a small striped valance */
+.booth {
+    display: flex;
+    flex-direction: column;
+    background: var(--sticker);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow:
+        0 0 0 5px var(--sticker),
+        0 0 0 6px var(--line),
+        0 10px 22px rgba(60, 45, 25, 0.08);
+    overflow: hidden;
+}
+
+.booth-awning {
+    position: relative;
+    height: 12px;
+    margin-bottom: 11px;
+    background: repeating-linear-gradient(90deg, var(--accent-soft) 0 22px, var(--accent-pale) 22px 44px);
+}
+
+.booth-awning::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 11px;
+    background:
+        radial-gradient(circle at 11px 0, var(--accent-soft) 0 10.5px, transparent 11px),
+        radial-gradient(circle at 33px 0, var(--accent-pale) 0 10.5px, transparent 11px);
+    background-size: 44px 11px;
+    background-repeat: repeat-x;
+}
+
+.booth-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 1.1rem 1.5rem 1.3rem;
+}
+
+.booth-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.7rem;
+    font-family: var(--hand);
+    line-height: 1.05;
+}
+
+.booth-no {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 0 0.7rem 0.1rem;
+    transform: rotate(-3deg);
+}
+
+.booth-name {
+    font-family: var(--hand);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 0;
+}
+
+.booth-date {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-soft);
+}
+
+.booth-notes {
+    font-size: 1rem;
+    line-height: 1.55;
+    margin: 0.6rem 0 1rem;
+}
+
+/* Ingredient sketches along the bottom of the card: tea first, then flavorings */
+.ingredients {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 0.6rem 1.1rem;
+    margin: auto 0 0;
+    padding: 0.9rem 0 0;
+    border-top: 1px dashed var(--line);
+    list-style: none;
+}
+
+.ingredient {
+    width: 88px;
+    text-align: center;
+}
+
+.ingredient-art {
+    width: 88px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sketches are drawn on white; multiply lets the card show through */
+.ingredient-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+/* Until a sketch exists: a soft ring with the ingredient's initial */
+.ingredient-art.missing {
+    border: 2px dotted #d9a27c;
+    border-radius: 50%;
+    background: var(--accent-pale);
+    font-family: var(--hand);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent-deep);
+}
+
+.ingredient-name {
+    font-family: var(--hand);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.05;
+    margin-top: 0.25rem;
+}
+
+/* Closing note and footer */
+/* Plain type (not the handwriting font) so the note is easy to read */
+.brewery-closing {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    text-align: center;
+    text-wrap: balance;
+    max-width: 34rem;
+    margin: 1.75rem auto 0;
+    padding: 1rem 1.5rem;
+}
+
+.brewery-status {
+    font-family: var(--hand);
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.brewery-foot {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    padding: 0 1rem 2rem;
+}
+
+.brewery-foot a {
+    color: inherit;
+}
+
+@media (max-width: 820px) {
+    .awning {
+        height: 48px;
+    }
+
+    .brewery-hero {
+        flex-direction: column;
+        text-align: center;
+        /* Room at the bottom for the stamp, so it never covers the text */
+        padding: 1.5rem 1.25rem 4rem;
+        gap: 1rem;
+    }
+
+    .brewery-blurb {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .brewery-stamp {
+        width: 84px;
+        height: 84px;
+        bottom: -26px;
+        right: 4px;
+    }
+
+    .brewery-stamp span:first-child {
+        font-size: 1rem;
+    }
+
+    .brewery-stamp span:last-child {
+        font-size: 1.2rem;
+    }
+
+    .booths {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .gallery {
+        flex-wrap: wrap;
+    }
+
+    .snapshot {
+        flex: 0 0 calc(33.333% - 0.6rem);
+        max-width: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .snapshot {
+        flex-basis: calc(50% - 0.45rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snapshot {
+        transition: none;
+    }
+}

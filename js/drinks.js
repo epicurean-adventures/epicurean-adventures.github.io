@@ -1,4 +1,6 @@
-// drinks.js - renders the Spencer's Bar drinks ledger from projects/drinks.json.
+// drinks.js - renders the "Bar collection" section of the Spencer's Bar page
+// (the bottles and cans we have tried) from projects/drinks.json. The featured
+// cocktails above it are rendered by cocktails.js.
 //
 // Each drink groups one or more photos with dates preserved, plus style, ABV,
 // tasting notes, and a rating slot. Filters are two levels: category then
@@ -52,6 +54,13 @@ class DrinksPage {
             // Deep link: drinks.html#drink-id opens that drink's details
             const hash = decodeURIComponent(window.location.hash.replace('#', ''));
             if (hash && this.drinks.some(d => d.id === hash)) this.openModal(hash);
+            // A category link or #collection should land on the collection,
+            // which sits below the cocktails (wait for them to take their space)
+            if (params.get('cat') || hash === 'collection') {
+                (window.cocktailsReady || Promise.resolve()).then(() => {
+                    document.getElementById('collection').scrollIntoView({ behavior: 'instant' });
+                });
+            }
             document.addEventListener('langchange', () => {
                 this.buildFilters(true);
                 this.render();
@@ -152,6 +161,11 @@ class DrinksPage {
         return `<span class="drink-rating" title="${drink.rating}/5">${stars}</span>`;
     }
 
+    // ABV badge; nothing when the ABV is not recorded yet (abv: null)
+    abvHtml(drink) {
+        return drink.abv ? `<span class="badge drink-abv">${this.esc(drink.abv)}</span>` : '';
+    }
+
     // Brewery/distillery block: logo (or monogram fallback) + name, location below
     makerHtml(drink) {
         const mark = drink.makerLogo
@@ -192,7 +206,7 @@ class DrinksPage {
                 <div class="plant-card-body">
                     <div class="d-flex justify-content-between align-items-start gap-1">
                         <h2 class="plant-card-title">${this.esc(drink.name)}</h2>
-                        <span class="badge drink-abv">${this.esc(drink.abv)}</span>
+                        ${this.abvHtml(drink)}
                     </div>
                     <div class="drink-style">${this.esc(I18N.tr(drink.style))} ${this.ratingHtml(drink)}</div>
                     ${this.makerHtml(drink)}
@@ -221,7 +235,7 @@ class DrinksPage {
                 <a href="${photo.src}" target="_blank" rel="noopener">
                     <img src="${photo.src}" alt="${this.esc(drink.name)}" loading="lazy" />
                 </a>
-                <figcaption><i class="fas fa-calendar-day me-1"></i>${this.fmtDate(photo.date)} &middot; ${photo.time}</figcaption>
+                <figcaption><i class="fas fa-calendar-day me-1"></i>${this.fmtDate(photo.date)}${photo.time ? ` &middot; ${photo.time}` : ''}</figcaption>
             </figure>`).join('');
         const notes = I18N.tr(drink.notes);
 
@@ -229,7 +243,7 @@ class DrinksPage {
             <div class="d-flex flex-wrap gap-1 mb-2 align-items-center">
                 <span class="badge text-bg-warning">${this.catLabel(drink.category)}${drink.subcategory ? ' &middot; ' + this.esc(this.subLabel(drink.subcategory)) : ''}</span>
                 <span class="badge text-bg-light border">${this.esc(I18N.tr(drink.style))}</span>
-                <span class="badge drink-abv">${this.esc(drink.abv)}</span>
+                ${this.abvHtml(drink)}
                 ${this.ratingHtml(drink)}
             </div>
             ${notes ? `<p class="mb-1">${this.esc(notes)}</p>` : ''}

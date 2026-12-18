@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-20",
+ "updated": "2026-12-18",
  "drinks": [
   {
    "id": "rock-dove-ipa",
@@ -180,6 +180,209 @@
      "date": "2026-05-05",
      "time": "19:08",
      "original": "PXL_20260505_230822946.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bonterra-sauvignon-blanc",
+   "name": "Bonterra Sauvignon Blanc 2025",
+   "maker": "Bonterra Organic Estates",
+   "makerLocation": {
+    "en": "Hopland, CA",
+    "zh": "加州霍普兰"
+   },
+   "makerLogo": null,
+   "style": {
+    "en": "Sauvignon Blanc",
+    "zh": "长相思"
+   },
+   "category": "wine",
+   "subcategory": "White",
+   "abv": null,
+   "tags": [
+    "wine",
+    "white",
+    "sauvignon-blanc",
+    "organic"
+   ],
+   "notes": {
+    "en": "This California Sauvignon Blanc is made with organic grapes. The winery describes it as crisp with grapefruit, lime zest, tropical fruit and a tart finish. The label has a swallowtail butterfly on a grapevine.",
+    "zh": "这是一款用有机葡萄酿造的加州长相思。酒庄形容它清爽并带有西柚、青柠皮和热带水果的香气，收尾微酸。酒标上是一只停在葡萄藤上的凤蝶。"
+   },
+   "rating": null,
+   "dateTried": "2026-12-18",
+   "photos": [
+    {
+     "src": "projects/images/drinks/bonterra-sauvignon-blanc/2026-12-18.jpg",
+     "thumb": "projects/images/drinks/bonterra-sauvignon-blanc/2026-12-18_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18.webp"
+    }
+   ]
+  },
+  {
+   "id": "apothic-cabernet-sauvignon",
+   "name": "Apothic Cabernet Sauvignon 2025",
+   "maker": "Apothic Wines",
+   "makerLocation": {
+    "en": "Modesto, CA",
+    "zh": "加州莫德斯托"
+   },
+   "makerLogo": null,
+   "style": {
+    "en": "Cabernet Sauvignon",
+    "zh": "赤霞珠"
+   },
+   "category": "wine",
+   "subcategory": "Red",
+   "abv": "13.5%",
+   "tags": [
+    "wine",
+    "red",
+    "cabernet-sauvignon"
+   ],
+   "notes": {
+    "en": "This is a California Cabernet Sauvignon. The label calls it silky and full-bodied, and the winery describes jammy dark fruit with vanilla.",
+    "zh": "这是一款加州赤霞珠。酒标上写着“丝滑、酒体饱满”，酒庄则形容它有果酱般的深色水果香和香草气息。"
+   },
+   "rating": null,
+   "dateTried": "2026-12-18",
+   "photos": [
+    {
+     "src": "projects/images/drinks/apothic-cabernet-sauvignon/2026-12-18.jpg",
+     "thumb": "projects/images/drinks/apothic-cabernet-sauvignon/2026-12-18_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18.webp"
+    }
+   ]
+  },
+  {
+   "id": "luxardo-maraschino",
+   "name": "Luxardo Maraschino",
+   "maker": "Luxardo",
+   "makerLocation": {
+    "en": "Torreglia, Italy",
+    "zh": "意大利托雷利亚"
+   },
+   "makerLogo": null,
+   "style": {
+    "en": "Maraschino cherry liqueur",
+    "zh": "马拉斯奇诺樱桃利口酒"
+   },
+   "category": "spirits",
+   "subcategory": "Liqueur",
+   "abv": "32%",
+   "tags": [
+    "spirits",
+    "liqueur",
+    "cherry",
+    "maraschino"
+   ],
+   "notes": {
+    "en": "This clear cherry liqueur is distilled from Marasca cherries and has been made to the Luxardo family recipe since 1821. The bottle comes wrapped in straw. The back label suggests it over fruit salad, strawberries, kiwi and pineapple.",
+    "zh": "这款透明的樱桃利口酒用马拉斯卡酸樱桃蒸馏而成，沿用卢萨多家族自 1821 年传下来的配方。酒瓶外裹着草编。背标建议把它淋在水果沙拉、草莓、猕猴桃和菠萝上。"
+   },
+   "rating": null,
+   "dateTried": "2026-12-18",
+   "photos": [
+    {
+     "src": "projects/images/drinks/luxardo-maraschino/2026-12-18.jpg",
+     "thumb": "projects/images/drinks/luxardo-maraschino/2026-12-18_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18.webp"
+    },
+    {
+     "src": "projects/images/drinks/luxardo-maraschino/2026-12-18_2.jpg",
+     "thumb": "projects/images/drinks/luxardo-maraschino/2026-12-18_2_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18_2.webp"
+    }
+   ]
+  },
+  {
+   "id": "sfumato-rabarbaro",
+   "name": "Amaro Sfumato Rabarbaro",
+   "maker": "Antica Erboristeria Cappelletti",
+   "makerLocation": {
+    "en": "Aldeno, Trento, Italy",
+    "zh": "意大利特伦托阿尔代诺"
+   },
+   "makerLogo": null,
+   "style": {
+    "en": "Rhubarb amaro",
+    "zh": "大黄阿玛罗"
+   },
+   "category": "spirits",
+   "subcategory": "Amaro",
+   "abv": "20%",
+   "tags": [
+    "spirits",
+    "amaro",
+    "rhubarb",
+    "smoky"
+   ],
+   "notes": {
+    "en": "This rhubarb amaro comes from the Cappelletti family in Trentino. It is built on Chinese rhubarb and tastes smoky and bitter with alpine herbs. The name sfumato comes from the Italian word for smoke.",
+    "zh": "这款大黄阿玛罗来自特伦蒂诺的卡佩莱蒂家族。它以中国大黄为基底，味道烟熏而苦并带有高山草本的气息。sfumato 这个名字源自意大利语的“烟”。"
+   },
+   "rating": null,
+   "dateTried": "2026-12-18",
+   "photos": [
+    {
+     "src": "projects/images/drinks/sfumato-rabarbaro/2026-12-18.jpg",
+     "thumb": "projects/images/drinks/sfumato-rabarbaro/2026-12-18_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18.webp"
+    },
+    {
+     "src": "projects/images/drinks/sfumato-rabarbaro/2026-12-18_2.jpg",
+     "thumb": "projects/images/drinks/sfumato-rabarbaro/2026-12-18_2_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18_2.webp"
+    }
+   ]
+  },
+  {
+   "id": "belle-de-brillet",
+   "name": "Belle de Brillet",
+   "maker": "Maison Brillet",
+   "makerLocation": {
+    "en": "Charente, France",
+    "zh": "法国夏朗德"
+   },
+   "makerLogo": null,
+   "style": {
+    "en": "Pear liqueur with cognac",
+    "zh": "干邑梨子利口酒"
+   },
+   "category": "spirits",
+   "subcategory": "Liqueur",
+   "abv": "30%",
+   "tags": [
+    "spirits",
+    "liqueur",
+    "pear",
+    "cognac"
+   ],
+   "notes": {
+    "en": "This French liqueur blends Williams pear eau-de-vie with Brillet cognac. Maison Brillet was founded in 1850 in Charente and created it in 1985.",
+    "zh": "这款法国利口酒将威廉姆斯梨白兰地与 Brillet 干邑调配在一起。Maison Brillet 1850 年创立于夏朗德，并在 1985 年推出这款酒。"
+   },
+   "rating": null,
+   "dateTried": "2026-12-18",
+   "photos": [
+    {
+     "src": "projects/images/drinks/belle-de-brillet/2026-12-18.jpg",
+     "thumb": "projects/images/drinks/belle-de-brillet/2026-12-18_thumb.jpg",
+     "date": "2026-12-18",
+     "time": null,
+     "original": "pasted-2026-12-18.webp"
     }
    ]
   }

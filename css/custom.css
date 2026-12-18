@@ -188,6 +188,116 @@
     }
 }
 
+/* Spencer's Creations: his own cocktails, featured at the top of the page */
+.bar-section-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin: 1.25rem 0 0.25rem;
+}
+
+.bar-section-sub {
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+.creations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.75rem;
+}
+
+.creation-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.creation-card-img {
+    aspect-ratio: 4 / 5;
+}
+
+.creation-card .plant-card-body {
+    padding: 1rem 1.1rem 1.1rem;
+}
+
+.creation-card-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.15rem;
+}
+
+.creation-card-notes {
+    font-size: 0.9rem;
+    color: #495057;
+    margin: 0.5rem 0 0;
+}
+
+/* Bar collection: the bottles and cans, kept quieter than the cocktails */
+.bar-collection {
+    border-top: 1px solid #dee2e6;
+    padding-top: 1.25rem;
+}
+
+.bar-collection-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6c757d;
+    margin-bottom: 0.2rem;
+}
+
+.bar-collection-sub {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 0.9rem;
+}
+
+.collection-grid {
+    grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+    gap: 1rem;
+}
+
+.collection-grid .plant-card-title {
+    font-size: 0.92rem;
+}
+
+.collection-grid .plant-card-body {
+    padding: 0.6rem 0.7rem 0.7rem;
+}
+
+.collection-grid .drink-maker-name {
+    font-size: 0.82rem;
+}
+
+/* Narrow cards: the maker's name drops below a wide logo instead of being clipped */
+.collection-grid .drink-maker-row {
+    flex-wrap: wrap;
+    gap: 0.3rem 0.5rem;
+}
+
+.collection-grid .drink-maker-row > div {
+    flex: 1 1 5.5rem;
+    min-width: 0;
+}
+
+.collection-grid .drink-maker-logo {
+    height: 28px;
+    max-width: 90px;
+}
+
+/* Narrow cards: a long ABV badge drops below the name instead of overflowing */
+.collection-grid .plant-card-body > .d-flex {
+    flex-wrap: wrap;
+}
+
+/* Links to #creations / #collection land below the fixed navbar */
+#creations,
+#collection {
+    scroll-margin-top: 72px;
+}
+
 .drink-maker-row {
     display: flex;
     align-items: center;

@@ -1,0 +1,204 @@
+{
+ "updated": "2026-12-18",
+ "sketches": [
+  "earl-grey",
+  "green-tea",
+  "blackberry",
+  "ginger",
+  "turmeric",
+  "prickly-pear",
+  "grapefruit",
+  "persimmon"
+ ],
+ "kitchen": [
+  {
+   "src": "projects/images/kombucha/kitchen/01.jpg",
+   "thumb": "projects/images/kombucha/kitchen/01_thumb.jpg",
+   "date": null,
+   "original": "pasted-2026-12-18_01.webp",
+   "caption": {
+    "en": "Weighing things out under supervision",
+    "zh": "称料时有猫监工"
+   }
+  },
+  {
+   "src": "projects/images/kombucha/kitchen/02.jpg",
+   "thumb": "projects/images/kombucha/kitchen/02_thumb.jpg",
+   "date": null,
+   "original": "pasted-2026-12-18_02.webp",
+   "caption": {
+    "en": "The fruit goes into one bottle at a time",
+    "zh": "一瓶一瓶地加水果"
+   }
+  },
+  {
+   "src": "projects/images/kombucha/kitchen/03.jpg",
+   "thumb": "projects/images/kombucha/kitchen/03_thumb.jpg",
+   "date": null,
+   "original": "pasted-2026-12-18_03.webp",
+   "caption": {
+    "en": "In the glass",
+    "zh": "倒进杯里"
+   }
+  }
+ ],
+ "batches": [
+  {
+   "id": "turmeric-ginger-blackberry",
+   "batch": 1,
+   "name": {
+    "en": "Turmeric-Ginger Blackberry",
+    "zh": "姜黄生姜黑莓"
+   },
+   "tea": "Earl Grey",
+   "flavorings": [
+    {
+     "en": "Blackberries",
+     "zh": "黑莓",
+     "key": "blackberry"
+    },
+    {
+     "en": "Ginger",
+     "zh": "生姜",
+     "key": "ginger"
+    },
+    {
+     "en": "Turmeric",
+     "zh": "姜黄",
+     "key": "turmeric"
+    }
+   ],
+   "bottled": "2026-11-15",
+   "notes": {
+    "en": "The fruit turns this batch ruby red in the bottle, and it opens with plenty of fizz.",
+    "zh": "水果让这一批在瓶中慢慢变成宝石红色，开瓶时气泡十足。"
+   },
+   "tags": [
+    "earl-grey",
+    "blackberry",
+    "ginger",
+    "turmeric"
+   ],
+   "photos": [
+    {
+     "src": "projects/images/kombucha/turmeric-ginger-blackberry/01.jpg",
+     "thumb": "projects/images/kombucha/turmeric-ginger-blackberry/01_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18_01.webp",
+     "caption": {
+      "en": "Bottling day",
+      "zh": "装瓶当天"
+     }
+    },
+    {
+     "src": "projects/images/kombucha/turmeric-ginger-blackberry/02.jpg",
+     "thumb": "projects/images/kombucha/turmeric-ginger-blackberry/02_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18_02.webp",
+     "caption": {
+      "en": "Opening a bottle",
+      "zh": "开瓶"
+     }
+    },
+    {
+     "src": "projects/images/kombucha/turmeric-ginger-blackberry/03.jpg",
+     "thumb": "projects/images/kombucha/turmeric-ginger-blackberry/03_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18_03.webp",
+     "caption": {
+      "en": "Plenty of fizz",
+      "zh": "气泡很足"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prickly-pear",
+   "batch": 2,
+   "name": {
+    "en": "Prickly Pear",
+    "zh": "仙人掌果"
+   },
+   "tea": "Earl Grey",
+   "flavorings": [
+    {
+     "en": "Prickly pear syrup",
+     "zh": "仙人掌果糖浆",
+     "key": "prickly-pear"
+    }
+   ],
+   "bottled": null,
+   "notes": {
+    "en": "This batch gets its flavor from prickly pear syrup.",
+    "zh": "这一批的风味来自仙人掌果糖浆。"
+   },
+   "tags": [
+    "earl-grey",
+    "prickly-pear"
+   ],
+   "photos": []
+  },
+  {
+   "id": "grapefruit-green-tea",
+   "batch": 3,
+   "name": {
+    "en": "Grapefruit Green Tea",
+    "zh": "西柚绿茶"
+   },
+   "tea": "Green tea",
+   "flavorings": [
+    {
+     "en": "Grapefruit",
+     "zh": "西柚",
+     "key": "grapefruit"
+    }
+   ],
+   "bottled": null,
+   "notes": {
+    "en": "This is the first batch on green tea, and it gets one very juicy grapefruit. Peaches inspected the bottles before release.",
+    "zh": "这是第一批用绿茶做底的，里面加了一个汁水很足的西柚。桃子在出品前亲自检验过每一瓶。"
+   },
+   "tags": [
+    "green-tea",
+    "grapefruit"
+   ],
+   "photos": [
+    {
+     "src": "projects/images/kombucha/grapefruit-green-tea/01.jpg",
+     "thumb": "projects/images/kombucha/grapefruit-green-tea/01_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18_01.webp",
+     "caption": {
+      "en": "Quality control by Peaches",
+      "zh": "桃子在质检"
+     }
+    }
+   ]
+  },
+  {
+   "id": "persimmon",
+   "batch": 4,
+   "name": {
+    "en": "Persimmon",
+    "zh": "柿子"
+   },
+   "tea": "Earl Grey",
+   "flavorings": [
+    {
+     "en": "Persimmon",
+     "zh": "柿子",
+     "key": "persimmon"
+    }
+   ],
+   "bottled": null,
+   "notes": {
+    "en": "This batch is a stronger brew flavored with persimmon.",
+    "zh": "这一批以柿子调味，口味比前几批更浓。"
+   },
+   "tags": [
+    "persimmon"
+   ],
+   "photos": []
+  }
+ ]
+}

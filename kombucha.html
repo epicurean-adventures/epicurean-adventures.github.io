@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Spencer's Brewery: small-batch kombucha brewed at home with real tea and whole fruit." />
+        <meta name="author" content="Spencer and Yunyi" />
+        <title>Spencer's Brewery</title>
+        <!-- A standalone page: it does not load the site's navbar, sidebar or styles -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap" rel="stylesheet" />
+        <link href="css/brewery.css" rel="stylesheet" />
+    </head>
+    <body class="brewery-page">
+        <!-- The booth cover across the top of the page -->
+        <div class="awning" aria-hidden="true"></div>
+
+        <nav class="brewery-topbar" aria-label="Site">
+            <a href="index.html" data-i18n="kombucha.back">Back to Epicurean Adventures</a>
+            <button class="brewery-lang" id="lang-toggle" type="button">中文</button>
+        </nav>
+
+        <main class="brewery">
+            <!-- Shop sign: the only place the logo appears -->
+            <header class="brewery-hero sticker">
+                <h1 class="visually-hidden" data-i18n="kombucha.title">Spencer's Brewery</h1>
+                <img class="brewery-logo" src="projects/images/kombucha/logo.svg"
+                     alt="Spencer's Brewery logo: a calico cat beside a tipped-over bottle" />
+                <div>
+                    <p class="brewery-tagline" data-i18n="kombucha.tagline">We brew kombucha at home in small batches.</p>
+                    <p class="brewery-blurb" data-i18n="kombucha.blurb">
+                        Spencer makes a few bottles at a time in our kitchen with real tea and
+                        whole fruit, and every batch gets a new flavor.
+                    </p>
+                    <span class="brewery-sofar" id="brewery-sofar"></span>
+                </div>
+                <div class="brewery-stamp" aria-hidden="true">
+                    <span data-i18n="kombucha.stamp1">Home brewed</span>
+                    <span data-i18n="kombucha.stamp2">Est. 2026</span>
+                </div>
+            </header>
+
+            <div class="bunting" aria-hidden="true"></div>
+
+            <p class="brewery-status" id="brewery-status" data-i18n="kombucha.loading">Fermenting...</p>
+
+            <!-- Every photo together: the batch photos, then the kitchen photos -->
+            <section id="brewery-gallery" hidden>
+                <h2 class="ribbon-heading"><span data-i18n="kombucha.gallery">From our kitchen</span></h2>
+                <div class="gallery" id="brewery-gallery-photos"></div>
+            </section>
+
+            <!-- One card per batch (built from projects/kombucha.json) -->
+            <h2 class="ribbon-heading"><span data-i18n="kombucha.lineup">The lineup</span></h2>
+            <div class="booths" id="brewery-batches"></div>
+
+            <div class="flourish" aria-hidden="true">&#10086;</div>
+            <p class="brewery-closing sticker" data-i18n="kombucha.closing">
+                Every bottle goes to family and friends for now. We are not taking orders yet.
+            </p>
+        </main>
+
+        <footer class="brewery-foot">
+            &copy; 2026 <a href="index.html">Epicurean Adventures</a>
+        </footer>
+
+        <script src="js/i18n.js"></script>
+        <script src="js/kombucha.js"></script>
+    </body>
+</html>

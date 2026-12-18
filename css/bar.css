@@ -1,0 +1,420 @@
+/* bar.css - Spencer's Bar (drinks.html) only.
+ *
+ * The page keeps the site shell (navbar, sidebar) and the same pieces as
+ * before: the hero with the wooden sign, Spencer's Creations, and the Bar
+ * collection with its search and filters. This file gives them the look of a
+ * quiet speakeasy: a warm near-black room, brass lines and cream type, with
+ * Playfair Display for names and EB Garamond for reading text.
+ *
+ * Everything is scoped to body.bar-page, so no other page changes.
+ */
+
+.bar-page {
+    --bar-bg: #14110f;
+    --bar-panel: #1e1915;
+    --bar-panel-hi: #272019;
+    --brass: #c9a25d;
+    --brass-bright: #e4c88e;
+    --brass-line: rgba(201, 162, 93, 0.3);
+    --cream: #f0e7d8;
+    --cream-soft: #c2b6a1;
+    --cream-dim: #94897a;
+    --display: 'Playfair Display', 'Songti SC', 'Noto Serif SC', Georgia, serif;
+    --reading: 'EB Garamond', 'Songti SC', 'Noto Serif SC', Georgia, serif;
+}
+
+/* ─── The room ───────────────────────────────────────────────────────────── */
+
+.bar-page #layoutSidenav_content {
+    color: var(--cream);
+    background:
+        radial-gradient(ellipse 70% 420px at 50% 0, rgba(201, 162, 93, 0.1), transparent 70%),
+        var(--bar-bg);
+}
+
+/* A wider margin around the page than the rest of the site. The side padding
+   needs !important because the shell's px-4 class sets its own that way. */
+.bar-page main > .container-fluid {
+    padding-top: 1.25rem;
+    padding-bottom: 1.5rem;
+    padding-left: clamp(2.25rem, 5vw, 3.5rem) !important;
+    padding-right: clamp(2.25rem, 5vw, 3.5rem) !important;
+}
+
+.bar-page main p {
+    font-family: var(--reading);
+}
+
+/* ─── Hero: the name over a brass rule, beside the wooden sign ───────────── */
+
+.bar-page .drinks-hero {
+    align-items: center;
+    padding: 1.25rem 0 1.5rem;
+    margin-bottom: 0;
+}
+
+.bar-page .drinks-hero h1 {
+    font-family: var(--display);
+    font-size: clamp(2.3rem, 4.5vw, 3.2rem);
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--cream);
+    margin: 0 0 0.9rem;
+    padding-bottom: 0.9rem;
+    position: relative;
+}
+
+/* A short double rule, the kind engraved under a name on a menu */
+.bar-page .drinks-hero h1::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 5.5rem;
+    height: 5px;
+    border-top: 1px solid var(--brass);
+    border-bottom: 1px solid var(--brass);
+}
+
+.bar-page .drinks-hero p {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--cream-soft);
+    max-width: 36rem;
+}
+
+.bar-page .drinks-hero-sign {
+    filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.7));
+}
+
+/* ─── Section headings ───────────────────────────────────────────────────── */
+
+/* A brass line with a small diamond in the middle */
+.bar-page .bar-creations,
+.bar-page .bar-collection {
+    position: relative;
+    border-top: none;
+    padding-top: 2rem;
+    background: linear-gradient(90deg, transparent, var(--brass-line) 20%, var(--brass-line) 46%, transparent 46%, transparent 54%, var(--brass-line) 54%, var(--brass-line) 80%, transparent) center top 4px / 100% 1px no-repeat;
+}
+
+.bar-page .bar-creations::before,
+.bar-page .bar-collection::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    margin-left: -4px;
+    background: var(--brass);
+    transform: rotate(45deg);
+}
+
+.bar-page .bar-section-title {
+    font-family: var(--display);
+    font-size: 2rem;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--brass-bright);
+    margin: 0 0 0.3rem;
+}
+
+/* Chinese has no true italic, so the slanted title is set upright there */
+html[lang^='zh'] .bar-page .bar-section-title {
+    font-style: normal;
+}
+
+.bar-page .bar-section-sub {
+    font-size: 1.15rem;
+    color: var(--cream-soft);
+    margin-bottom: 1.4rem;
+}
+
+.bar-page .bar-collection-title {
+    font-family: var(--display);
+    font-size: 1.05rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    color: var(--brass);
+    margin-bottom: 0.3rem;
+}
+
+.bar-page .bar-collection-sub {
+    font-size: 1.08rem;
+    color: var(--cream-soft);
+    margin-bottom: 1.1rem;
+}
+
+/* ─── Cards ──────────────────────────────────────────────────────────────── */
+
+.bar-page .plant-card {
+    background: var(--bar-panel);
+    border: 1px solid var(--brass-line);
+    border-radius: 6px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bar-page .plant-card:hover,
+.bar-page .plant-card:focus-visible {
+    border-color: var(--brass);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
+    transform: translateY(-3px);
+    outline: none;
+}
+
+/* Photos sit a little dimmer until the card is hovered, like under low light */
+.bar-page .plant-card-img {
+    filter: brightness(0.92) saturate(0.95);
+    transition: filter 0.2s ease;
+}
+
+.bar-page .plant-card:hover .plant-card-img {
+    filter: none;
+}
+
+.bar-page .creation-card {
+    border: 1px solid var(--brass-line);
+    border-radius: 6px;
+}
+
+/* A fine inner frame on the featured cards */
+.bar-page .creation-card .plant-card-body {
+    position: relative;
+    padding: 1.15rem 1.2rem 1.2rem;
+    border-top: 1px solid var(--brass-line);
+}
+
+.bar-page .creation-card-title {
+    font-family: var(--display);
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 0.25rem;
+}
+
+.bar-page .plant-card-title {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--cream);
+}
+
+.bar-page .collection-grid .plant-card-title {
+    font-size: 1rem;
+    line-height: 1.25;
+}
+
+/* Style line: small brass capitals */
+.bar-page .drink-style {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-top: 0.3rem;
+}
+
+.bar-page .creation-card-notes {
+    font-size: 1.1rem;
+    line-height: 1.45;
+    color: var(--cream-soft);
+    margin-top: 0.65rem;
+}
+
+.bar-page .plant-card-date {
+    color: var(--cream-dim);
+    margin-top: 0.6rem;
+}
+
+.bar-page .badge.drink-abv {
+    background: transparent;
+    color: var(--brass-bright);
+    border: 1px solid var(--brass-line);
+    font-weight: 600;
+}
+
+.bar-page .drink-rating {
+    color: var(--brass-bright);
+}
+
+/* Makers: the name in cream, and the logo on a small cream label so that
+   dark logos stay visible */
+.bar-page .drink-maker-name {
+    color: var(--cream);
+    font-weight: 500;
+}
+
+.bar-page .drink-maker-loc {
+    color: var(--cream-dim);
+}
+
+.bar-page .drink-maker-logo {
+    background: #f3ecdf;
+    padding: 3px 5px;
+    border-radius: 4px;
+    box-sizing: content-box;
+}
+
+.bar-page .drink-maker-monogram {
+    background: transparent;
+    color: var(--brass-bright);
+    border: 1px solid var(--brass);
+}
+
+/* ─── Search and filters ─────────────────────────────────────────────────── */
+
+.bar-page .plants-search .input-group-text,
+.bar-page .plants-search .form-control {
+    background: var(--bar-panel);
+    border-color: var(--brass-line);
+    color: var(--cream);
+}
+
+.bar-page .plants-search .input-group-text {
+    color: var(--brass);
+}
+
+.bar-page .plants-search .form-control::placeholder {
+    color: var(--cream-dim);
+}
+
+.bar-page .plants-search .form-control:focus {
+    border-color: var(--brass);
+    box-shadow: 0 0 0 0.2rem rgba(201, 162, 93, 0.2);
+}
+
+.bar-page .btn-outline-warning,
+.bar-page .btn-outline-secondary {
+    --bs-btn-color: var(--brass-bright);
+    --bs-btn-border-color: var(--brass-line);
+    --bs-btn-hover-color: var(--cream);
+    --bs-btn-hover-bg: var(--bar-panel-hi);
+    --bs-btn-hover-border-color: var(--brass);
+    --bs-btn-active-color: #1a1410;
+    --bs-btn-active-bg: var(--brass);
+    --bs-btn-active-border-color: var(--brass);
+    --bs-btn-focus-shadow-rgb: 201, 162, 93;
+    letter-spacing: 0.04em;
+}
+
+.bar-page .btn-outline-secondary {
+    --bs-btn-color: var(--cream-soft);
+}
+
+.bar-page main .text-muted {
+    color: var(--cream-dim) !important;
+}
+
+.bar-page .spinner-border.text-warning {
+    color: var(--brass) !important;
+}
+
+.bar-page #loading-message {
+    color: var(--cream-soft);
+}
+
+/* ─── Footer ─────────────────────────────────────────────────────────────── */
+
+.bar-page footer.bg-light {
+    background: #0f0d0b !important;
+    border-top: 1px solid var(--brass-line);
+}
+
+.bar-page footer .text-muted,
+.bar-page footer a {
+    color: var(--cream-dim) !important;
+}
+
+/* ─── Detail pop-ups ─────────────────────────────────────────────────────── */
+
+.bar-page .modal-content {
+    background: var(--bar-panel);
+    color: var(--cream);
+    border: 1px solid var(--brass);
+    border-radius: 6px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+
+.bar-page .modal-backdrop.show {
+    opacity: 0.75;
+}
+
+.bar-page .modal-header {
+    border-bottom: 1px solid var(--brass-line);
+}
+
+.bar-page .modal-title {
+    font-family: var(--display);
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: var(--cream);
+}
+
+.bar-page .modal .btn-close {
+    filter: invert(1) sepia(0.4) brightness(1.3);
+    opacity: 0.8;
+}
+
+.bar-page .modal-body p,
+.bar-page .modal-body li {
+    font-family: var(--reading);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    color: var(--cream);
+}
+
+.bar-page .modal-body p.small {
+    font-family: inherit;
+    font-size: 0.85rem;
+}
+
+.bar-page .modal-body .text-muted {
+    color: var(--cream-dim) !important;
+}
+
+.bar-page .modal-body h6 {
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--brass);
+}
+
+.bar-page .modal-body .badge.text-bg-warning {
+    background: var(--brass) !important;
+    color: #1a1410 !important;
+}
+
+.bar-page .modal-body .badge.text-bg-light {
+    background: transparent !important;
+    color: var(--cream-soft) !important;
+    border-color: var(--brass-line) !important;
+}
+
+.bar-page .plant-photo-figure img {
+    border: 1px solid var(--brass-line);
+    border-radius: 4px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+
+.bar-page .plant-photo-figure figcaption {
+    color: var(--cream-soft);
+}
+
+@media (max-width: 576px) {
+    .bar-page .drinks-hero {
+        align-items: flex-start;
+    }
+
+    .bar-page .drinks-hero p {
+        font-size: 1.12rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bar-page .plant-card,
+    .bar-page .plant-card-img {
+        transition: none;
+    }
+}

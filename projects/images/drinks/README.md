@@ -20,5 +20,8 @@ New drink fields in `drinks.json`: `rating` (null now; 0-5 shows as stars),
 from the data - new values appear automatically), `abv`, `notes`, `dateTried`,
 plus `maker` / `makerLocation` / `makerLogo`.
 
+`abv` and a photo's `time` may be null when unknown; the page then leaves out
+the ABV badge and the time in the photo caption.
+
 `_logos/` holds small brewery/distillery logos (webp). If `makerLogo` is null
 the page shows a monogram badge instead (e.g. FOC for Fat Orange Cat).

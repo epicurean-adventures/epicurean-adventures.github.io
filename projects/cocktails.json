@@ -1,0 +1,196 @@
+{
+ "updated": "2026-12-18",
+ "cocktails": [
+  {
+   "id": "mojito",
+   "name": {
+    "en": "Mojito",
+    "zh": "莫吉托"
+   },
+   "base": "Rum",
+   "style": {
+    "en": "Highball",
+    "zh": "高球"
+   },
+   "glass": {
+    "en": "Highball glass",
+    "zh": "高球杯"
+   },
+   "ingredients": [
+    {
+     "en": "White rum",
+     "zh": "白朗姆酒"
+    },
+    {
+     "en": "Fresh lime juice",
+     "zh": "鲜青柠汁"
+    },
+    {
+     "en": "Mint leaves",
+     "zh": "薄荷叶"
+    },
+    {
+     "en": "Simple syrup",
+     "zh": "糖浆"
+    },
+    {
+     "en": "Soda water",
+     "zh": "苏打水"
+    },
+    {
+     "en": "Crushed ice",
+     "zh": "碎冰"
+    }
+   ],
+   "notes": {
+    "en": "Rum, lime and mint are served over crushed ice with a mint sprig and a glass straw.",
+    "zh": "朗姆酒、青柠和薄荷倒在碎冰上，再插上一枝薄荷和一根玻璃吸管。"
+   },
+   "tags": [
+    "rum",
+    "mint",
+    "lime",
+    "highball"
+   ],
+   "rating": null,
+   "dateMade": null,
+   "photos": [
+    {
+     "src": "projects/images/cocktails/mojito/01.jpg",
+     "thumb": "projects/images/cocktails/mojito/01_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18.webp"
+    }
+   ]
+  },
+  {
+   "id": "new-york-sour",
+   "name": {
+    "en": "New York Sour",
+    "zh": "纽约酸酒"
+   },
+   "base": "Whiskey",
+   "style": {
+    "en": "Sour",
+    "zh": "酸酒"
+   },
+   "glass": {
+    "en": "Rocks glass",
+    "zh": "古典杯"
+   },
+   "ingredients": [
+    {
+     "en": "Rye or bourbon whiskey",
+     "zh": "黑麦或波本威士忌"
+    },
+    {
+     "en": "Fresh lemon juice",
+     "zh": "鲜柠檬汁"
+    },
+    {
+     "en": "Simple syrup",
+     "zh": "糖浆"
+    },
+    {
+     "en": "Egg white for the foam",
+     "zh": "蛋清（打出泡沫）"
+    },
+    {
+     "en": "Red wine floated on top",
+     "zh": "红葡萄酒（漂浮在最上层）"
+    }
+   ],
+   "notes": {
+    "en": "This is a whiskey sour with red wine floated on top under a cap of foam. The wine gives it the two-tone look.",
+    "zh": "这是一杯顶上漂着红葡萄酒和一层泡沫的威士忌酸酒。红葡萄酒让它呈现上红下黄的两层。"
+   },
+   "tags": [
+    "whiskey",
+    "sour",
+    "red-wine",
+    "layered"
+   ],
+   "rating": null,
+   "dateMade": null,
+   "photos": [
+    {
+     "src": "projects/images/cocktails/new-york-sour/01.jpg",
+     "thumb": "projects/images/cocktails/new-york-sour/01_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18.webp"
+    }
+   ]
+  },
+  {
+   "id": "paper-plane",
+   "name": {
+    "en": "Paper Plane",
+    "zh": "纸飞机"
+   },
+   "base": "Whiskey",
+   "style": {
+    "en": "Sour",
+    "zh": "酸酒"
+   },
+   "glass": {
+    "en": "Rocks glass",
+    "zh": "古典杯"
+   },
+   "ingredients": [
+    {
+     "en": "Bulleit 95 rye whiskey",
+     "zh": "Bulleit 95 黑麦威士忌"
+    },
+    {
+     "en": "Amaro Nonino",
+     "zh": "Amaro Nonino 阿玛罗"
+    },
+    {
+     "en": "Aperol",
+     "zh": "阿佩罗"
+    },
+    {
+     "en": "Fresh lemon juice",
+     "zh": "鲜柠檬汁"
+    }
+   ],
+   "notes": {
+    "en": "Four ingredients are shaken in equal parts. Spencer's version uses rye in place of the usual bourbon. He serves it either over a large ice cube or up with a foam top and bitters pulled into hearts.",
+    "zh": "四种材料等量摇匀。Spencer 的版本用黑麦威士忌代替常见的波本。他有时加一大块冰，有时不加冰并在顶上打一层泡沫，再把苦精拉成爱心。"
+   },
+   "tags": [
+    "whiskey",
+    "rye",
+    "amaro",
+    "aperol",
+    "sour",
+    "foam",
+    "bitters"
+   ],
+   "rating": null,
+   "dateMade": null,
+   "photos": [
+    {
+     "src": "projects/images/cocktails/paper-plane/01.jpg",
+     "thumb": "projects/images/cocktails/paper-plane/01_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18.webp",
+     "caption": {
+      "en": "Over a large ice cube",
+      "zh": "加一大块冰"
+     }
+    },
+    {
+     "src": "projects/images/cocktails/paper-plane/02.jpg",
+     "thumb": "projects/images/cocktails/paper-plane/02_thumb.jpg",
+     "date": null,
+     "original": "pasted-2026-12-18_2.webp",
+     "caption": {
+      "en": "With foam and bitters hearts",
+      "zh": "带泡沫和苦精爱心"
+     }
+    }
+   ]
+  }
+ ]
+}

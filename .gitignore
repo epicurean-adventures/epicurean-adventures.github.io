@@ -1,6 +1,8 @@
 # Full-resolution photo originals (large, may contain GPS EXIF) - keep local only
 projects/images/plant-pictures/_originals/
 projects/images/drinks/_originals/
+projects/images/cocktails/_originals/
+projects/images/kombucha/_originals/
 .env
 .DS_Store
 projects/images/peaches/_originals/
