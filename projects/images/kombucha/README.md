@@ -39,7 +39,14 @@ belong to one batch. They are listed in the top-level `kitchen` array of
 white background (the page blends the white away). The key is a flavoring's
 `key` in `kombucha.json`, or the tea name in lower case with dashes.
 
-The sketches have black brush outlines and bright natural colors. They were
+The sketches have black brush outlines and bright natural colors. Yunyi is
+replacing the generated ones with her own drawings.
+
+Yunyi drew `earl-grey`, `green-tea`, `blackberry` and `ginger` by hand in her
+sketch pad. Each drawing is cropped, centered on white and saved at 400 px. Do
+not run `tools/vivid_sketches.py` over these four files.
+
+The other sketches (`turmeric`, `prickly-pear`, `grapefruit`, `persimmon`) were
 made in two steps:
 
 1. Gemini drew each ingredient with soft, muted colors from the logo as a
