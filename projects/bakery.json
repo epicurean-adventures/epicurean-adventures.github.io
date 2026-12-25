@@ -1,0 +1,186 @@
+{
+ "updated": "2026-12-25",
+ "categories": [
+  "bread",
+  "cakes",
+  "cookies"
+ ],
+ "items": [
+  {
+   "id": "meringue-tart",
+   "name": {
+    "en": "Citrus meringue tart",
+    "zh": "柑橘蛋白霜挞"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/meringue-tart.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "strawberry-cake",
+   "name": {
+    "en": "Strawberry and cream cake",
+    "zh": "草莓奶油蛋糕"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/strawberry-cake.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "golden-loaf",
+   "name": {
+    "en": "Golden loaf",
+    "zh": "金黄吐司"
+   },
+   "category": "bread",
+   "photo": "projects/images/bakery/golden-loaf.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "macarons",
+   "name": {
+    "en": "Green macarons",
+    "zh": "绿色马卡龙"
+   },
+   "category": "cookies",
+   "photo": "projects/images/bakery/macarons.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "cherry-cake",
+   "name": {
+    "en": "Cherry and cream cake",
+    "zh": "樱桃奶油蛋糕"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/cherry-cake.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "blueberries-and-cream",
+   "name": {
+    "en": "Blueberries and cream",
+    "zh": "蓝莓奶油"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/blueberries-and-cream.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "raspberries-and-cream",
+   "name": {
+    "en": "Raspberries and cream",
+    "zh": "树莓奶油"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/raspberries-and-cream.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "golden-cookies",
+   "name": {
+    "en": "Golden cookies",
+    "zh": "金黄曲奇"
+   },
+   "category": "cookies",
+   "photo": "projects/images/bakery/golden-cookies.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "cheesecake",
+   "name": {
+    "en": "Burnt cheesecake",
+    "zh": "巴斯克芝士蛋糕"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/cheesecake.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "round-loaf",
+   "name": {
+    "en": "Round country loaf",
+    "zh": "乡村圆面包"
+   },
+   "category": "bread",
+   "photo": "projects/images/bakery/round-loaf.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "almond-thins",
+   "name": {
+    "en": "Almond thins",
+    "zh": "杏仁薄脆"
+   },
+   "category": "cookies",
+   "photo": "projects/images/bakery/almond-thins.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "crumb-cake",
+   "name": {
+    "en": "Crumb-topped cake",
+    "zh": "酥粒蛋糕"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/crumb-cake.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "sliced-loaf",
+   "name": {
+    "en": "Soft white loaf",
+    "zh": "白吐司"
+   },
+   "category": "bread",
+   "photo": "projects/images/bakery/sliced-loaf.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "almond-cookies",
+   "name": {
+    "en": "Almond cookies",
+    "zh": "杏仁片饼干"
+   },
+   "category": "cookies",
+   "photo": "projects/images/bakery/almond-cookies.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "green-cheesecake",
+   "name": {
+    "en": "Green burnt cheesecake",
+    "zh": "绿色巴斯克芝士蛋糕"
+   },
+   "category": "cakes",
+   "photo": "projects/images/bakery/green-cheesecake.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "piped-cookies",
+   "name": {
+    "en": "Piped cookies",
+    "zh": "裱花曲奇"
+   },
+   "category": "cookies",
+   "photo": "projects/images/bakery/piped-cookies.jpg",
+   "date": null,
+   "notes": null
+  }
+ ]
+}

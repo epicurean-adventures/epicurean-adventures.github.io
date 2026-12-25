@@ -1,0 +1,49 @@
+{
+ "updated": "2026-12-25",
+ "items": [
+  {
+   "id": "paella",
+   "name": {
+    "en": "Paella",
+    "zh": "西班牙海鲜饭"
+   },
+   "category": null,
+   "photo": "projects/images/kitchen/paella.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "breakfast",
+   "name": {
+    "en": "Toast, eggs and coffee",
+    "zh": "吐司、煎蛋和咖啡"
+   },
+   "category": null,
+   "photo": "projects/images/kitchen/breakfast.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "wings",
+   "name": {
+    "en": "Fried chicken wings",
+    "zh": "炸鸡翅"
+   },
+   "category": null,
+   "photo": "projects/images/kitchen/wings.jpg",
+   "date": null,
+   "notes": null
+  },
+  {
+   "id": "ramen",
+   "name": {
+    "en": "Ramen",
+    "zh": "拉面"
+   },
+   "category": null,
+   "photo": "projects/images/kitchen/ramen.jpg",
+   "date": null,
+   "notes": null
+  }
+ ]
+}

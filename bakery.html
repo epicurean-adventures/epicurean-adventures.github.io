@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Niuniu Bakery is a home bakery with breads, cakes and cookies." />
+        <meta name="author" content="Yunyi and Spencer" />
+        <title>Niuniu Bakery</title>
+        <!-- A standalone page: it does not load the site's navbar, sidebar or styles -->
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+        <link href="css/bakery.css" rel="stylesheet" />
+    </head>
+    <body class="bakery" data-items="projects/bakery.json">
+        <nav class="topbar" aria-label="Site">
+            <a href="index.html" data-i18n="bakery.back">Back to Epicurean Adventures</a>
+            <button id="lang-toggle" type="button">中文</button>
+        </nav>
+
+        <header class="sign">
+            <div class="doily"><img src="projects/images/bakery/logo.svg" alt="Niuniu Bakery logo: a tabby cat in a chef's hat" /></div>
+            <div>
+                <h1 data-i18n="bakery.title">Niuniu Bakery</h1>
+                <p class="tagline" data-i18n="bakery.tagline">I like baking!!</p>
+                <p data-i18n="bakery.blurb">This is a home bakery with a cat in charge. Niuniu wears the hat, and Yunyi does the baking.</p>
+                <a class="button" href="https://www.instagram.com/niuniubakery/" target="_blank" rel="noopener" data-i18n="bakery.insta">See more on Instagram</a>
+            </div>
+        </header>
+
+        <main>
+            <h2 data-i18n="bakery.case">In the display case</h2>
+            <div class="kinds" id="kinds"></div>
+            <p id="status" data-i18n="bakery.loading">In the oven...</p>
+            <img class="peek" src="projects/images/bakery/cat.svg" alt="" />
+            <div class="case" id="items"></div>
+        </main>
+
+        <section class="next-door">
+            <img src="projects/images/kitchen/paella.jpg" alt="Paella in a wide pan" />
+            <div>
+                <h2 data-i18n="bakery.kitchen">We also cook</h2>
+                <p data-i18n="bakery.kitchen.desc">The savory food lives next door in Pookah and Niuniu's Kitchen. It is just for fun.</p>
+                <a class="button" href="kitchen.html" data-i18n="bakery.kitchen.link">Visit the kitchen</a>
+            </div>
+        </section>
+
+        <footer>&copy; 2026 <a href="index.html">Epicurean Adventures</a></footer>
+        <script src="js/i18n.js"></script>
+        <script src="js/bakery.js"></script>
+    </body>
+</html>

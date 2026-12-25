@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Everyday cooking from Yunyi and Spencer." />
+        <meta name="author" content="Yunyi and Spencer" />
+        <title>Pookah and Niuniu's Kitchen</title>
+        <!-- A standalone page: it does not load the site's navbar, sidebar or styles -->
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+        <link href="css/bakery.css" rel="stylesheet" />
+    </head>
+    <body class="kitchen" data-items="projects/kitchen.json">
+        <nav class="topbar" aria-label="Site">
+            <a href="index.html" data-i18n="bakery.back">Back to Epicurean Adventures</a>
+            <button id="lang-toggle" type="button">中文</button>
+        </nav>
+
+        <header class="board">
+            <svg class="steam" viewBox="0 0 130 56" aria-hidden="true"><path d="M25 50q-12-11 0-22t0-22" /><path d="M65 50q-12-11 0-22t0-22" /><path d="M105 50q-12-11 0-22t0-22" /></svg>
+            <h1 data-i18n="kitchen.title">Pookah and Niuniu's Kitchen</h1>
+            <p data-i18n="kitchen.tagline">This is everyday cooking from the two of us, and we do it just for fun.</p>
+        </header>
+
+        <main>
+            <p id="status" data-i18n="kitchen.loading">Still simmering...</p>
+            <div class="snaps" id="items"></div>
+            <p class="links">
+                <a class="button" href="https://www.instagram.com/pookah.niuniu.kitchen/" target="_blank" rel="noopener" data-i18n="bakery.insta">See more on Instagram</a>
+                <a class="button" href="bakery.html" data-i18n="kitchen.bakery">Visit Niuniu Bakery</a>
+            </p>
+        </main>
+
+        <footer>&copy; 2026 <a href="index.html">Epicurean Adventures</a></footer>
+        <script src="js/i18n.js"></script>
+        <script src="js/bakery.js"></script>
+    </body>
+</html>

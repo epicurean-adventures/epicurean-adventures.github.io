@@ -47,6 +47,11 @@ and Chinese, and the replies written while working on it.
   sign at the top. Only the logo uses the bold black and orange; the page keeps
   the orange muted on large areas and uses soft tan frames. All photos share
   one strip above the lineup, and each batch is an even card.
+- `bakery.html` (Niuniu Bakery) and `kitchen.html` (Pookah and Niuniu's Kitchen)
+  are standalone pages that share `js/bakery.js` and `css/bakery.css`. The
+  bakery is the brand and follows its logo (cream, tabby brown and ear pink).
+  The kitchen is the casual page and is just for fun (pot red and butter
+  yellow). Their items are in `projects/bakery.json` and `projects/kitchen.json`.
 
 ## Images
 
