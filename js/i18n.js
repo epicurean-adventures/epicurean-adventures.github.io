@@ -213,6 +213,23 @@ const I18N = {
         'tea.Green tea': { en: 'Green tea', zh: '绿茶' },
         'tea.Black tea': { en: 'Black tea', zh: '红茶' },
 
+        // Drawing diary
+        'diary.title': { en: 'Drawing Diary', zh: '画画日记' },
+        'diary.intro': { en: 'This works like a camera, but Yunyi draws the picture. She keeps small things here that she sees, thinks about or discovers.', zh: '它用起来像一台相机，只是照片由 Yunyi 亲手画出来。她在这里记下看到的、想到的和新发现的小事。' },
+        'diary.draw': { en: 'Draw something', zh: '画点什么' },
+        'diary.loading': { en: 'Developing the film...', zh: '正在冲洗胶卷…' },
+        'diary.all': { en: 'Everything', zh: '全部' },
+        'diary.look': { en: 'Around me', zh: '身边' },
+        'diary.thought': { en: 'Thought', zh: '想法' },
+        'diary.found': { en: 'Discovery', zh: '发现' },
+        'diary.empty': { en: 'The film is loaded, and the first drawing is on its way.', zh: '胶卷已经装好，第一张画正在路上。' },
+        'diary.none': { en: 'There is nothing of this kind yet.', zh: '这一类还没有画。' },
+        'diary.more': { en: 'Show older drawings', zh: '看更早的画' },
+        'sidebar.diary': { en: 'Drawing Diary', zh: '画画日记' },
+        'home.diary.sub': { en: 'a camera that draws', zh: '会画画的相机' },
+        'home.diary.desc': { en: 'Yunyi draws small things that she sees, thinks about or discovers, one print at a time.', zh: 'Yunyi 把看到的、想到的和新发现的小事一张一张画下来。' },
+        'home.diary.link': { en: 'open the diary', zh: '翻开日记' },
+
         // Niuniu Bakery and the kitchen
         'bakery.title': { en: 'Niuniu Bakery', zh: '牛牛烘焙' },
         'bakery.tagline': { en: 'I like baking!!', zh: '我喜欢烘焙！！' },

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" role="img" aria-label="A yellow toy camera printing a drawing of a cat">
+<g stroke="#1d1b16" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-4 220 270)"><path fill="#fff" d="M138 214h164v136H138z"/><path fill="none" stroke-width="5" d="M176 330c-6-34 6-58 18-64l-3-24 20 14h22l20-14-3 24c12 8 22 30 16 64M208 284v3M236 284v3M214 300q8 7 16 0M168 298l24 4M276 298l-24 4"/></g>
+<path fill="#f0432a" d="M92 62V44h54v18z"/>
+<path fill="#ffd02e" d="M38 62h364a16 16 0 0 1 16 16v136a16 16 0 0 1-16 16H38a16 16 0 0 1-16-16V78a16 16 0 0 1 16-16z"/>
+<path fill="#1d1b16" d="M22 118h108M310 118h108M110 230h220" stroke-width="9"/>
+<circle cx="220" cy="142" r="70" fill="#1d1b16"/><circle cx="220" cy="142" r="50" fill="#fff" stroke="none"/><circle cx="220" cy="142" r="36" fill="#2c7be5" stroke="none"/>
+<path fill="#fff" d="M322 78h66v26h-66z"/></g>
+<path d="M200 130a26 26 0 0 1 20-14" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>

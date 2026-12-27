@@ -1,0 +1,94 @@
+/* diary.css - the public drawing diary (diary.html).
+ * A toy camera: a yellow body, black parts, a red shutter and white prints.
+ */
+
+* { box-sizing: border-box; }
+
+body {
+    --ink: #1d1b16;
+    --hand: 'Caveat', 'Kaiti SC', 'KaiTi', cursive;
+    margin: 0;
+    background: #ffd02e;
+    color: var(--ink);
+    font: 500 17px/1.5 'Figtree', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+[hidden] { display: none !important; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+h1, h2 { font-family: var(--hand); font-weight: 700; line-height: 1; margin: 0; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 15px;
+}
+
+button { font: inherit; color: inherit; border: 0; cursor: pointer; }
+.topbar button, #kinds button { background: #ffe48a; border-radius: 99px; min-height: 44px; padding: 0 16px; }
+#kinds [aria-pressed=true] { background: var(--ink); color: #ffd02e; }
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 52px;
+    padding: 24px 20px 44px;
+}
+
+header img { width: min(360px, 78vw); }
+header > div { max-width: 420px; }
+h1 { font-size: clamp(54px, 7vw, 80px); }
+
+.button {
+    display: inline-block;
+    background: #c9301a;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 99px;
+    padding: 12px 24px;
+}
+
+main { max-width: 1080px; margin: 0 auto; padding: 0 20px 48px; min-height: 30vh; }
+#kinds { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+h2 { font-size: 36px; margin: 38px 0 18px; }
+
+.day { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 28px 24px; align-items: start; }
+
+.print {
+    margin: 0;
+    padding: 12px 12px 14px;
+    background: #fff;
+    border-bottom: 8px solid var(--kind);
+    box-shadow: 0 5px 14px rgba(70, 50, 0, 0.28);
+    transform: rotate(-1.2deg);
+}
+
+.print:nth-child(even) { transform: rotate(1deg); }
+.look { --kind: #2c7be5; }
+.thought { --kind: #f07f1a; }
+.found { --kind: #d92f6b; }
+.print p { font: 600 26px/1.1 var(--hand); margin: 12px 4px 0; overflow-wrap: anywhere; white-space: pre-line; }
+.print small { display: block; margin: 8px 4px 0; font-size: 14px; color: #5d5748; }
+.words p { font-size: 34px; margin: 18px 10px; }
+#days > .button { display: block; margin: 40px auto 0; }
+.empty { font: 600 34px/1.15 var(--hand); text-align: center; max-width: 24ch; margin: 24px auto; }
+footer { text-align: center; font-size: 14px; padding: 24px; }
+
+@media (max-width: 720px) {
+    header { flex-direction: column; text-align: center; gap: 14px; padding-top: 8px; }
+}
+
+@media (max-width: 540px) {
+    .day { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+    .print { padding: 8px 8px 10px; }
+    .print p { font-size: 22px; }
+    .words p { font-size: 26px; margin: 12px 6px; }
+}

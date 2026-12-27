@@ -52,6 +52,15 @@ and Chinese, and the replies written while working on it.
   bakery is the brand and follows its logo (cream, tabby brown and ear pink).
   The kitchen is the casual page and is just for fun (pot red and butter
   yellow). Their items are in `projects/bakery.json` and `projects/kitchen.json`.
+- `diary.html` (Drawing Diary) is a standalone public page that shows the
+  drawings in `projects/diary.json`. It looks like a toy camera with a yellow
+  body, black parts, a red shutter and white prints.
+- `draw.html` is Yunyi's own camera page, where she draws and posts to the diary.
+  It is in English only. Unposted drawings stay in her browser. Its Post button
+  commits to `main` through the GitHub API (`js/draw-post.js`) with a key that
+  she pastes once and that never goes in the repo. Do not add outside scripts to
+  this page, and keep its Content-Security-Policy strict.
+- Posting adds commits from her phone, so pull before you edit `projects/diary.json`.
 
 ## Images
 

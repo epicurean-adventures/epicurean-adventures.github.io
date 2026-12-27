@@ -1,0 +1,14 @@
+{
+ "name": "Drawing diary",
+ "short_name": "Draw",
+ "id": "draw.html",
+ "start_url": "draw.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffd02e",
+ "theme_color": "#ffd02e",
+ "icons": [
+  { "src": "projects/images/diary/icon-192.png", "sizes": "192x192", "type": "image/png" },
+  { "src": "projects/images/diary/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+ ]
+}

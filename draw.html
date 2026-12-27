@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Draw in the diary</title>
+        <!-- This page holds a GitHub key, so it runs no outside scripts and talks only to GitHub -->
+        <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'" />
+        <meta name="robots" content="noindex" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+        <meta name="theme-color" content="#ffd02e" />
+        <link rel="manifest" href="draw.webmanifest" />
+        <link rel="icon" href="projects/images/diary/icon-192.png" />
+        <link rel="apple-touch-icon" href="projects/images/diary/icon-192.png" />
+        <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+        <link href="css/draw.css" rel="stylesheet" />
+    </head>
+    <body>
+<div class="screen" id="cam">
+  <header id="top"><span id="today"></span><span id="state" role="status"></span><span id="count" title="Drawings in the diary">0</span></header>
+  <main id="board">
+    <div id="paper" role="img" aria-label="Drawing paper"><img id="trace" alt="" hidden><canvas id="C"></canvas><canvas id="L"></canvas><canvas id="I"></canvas><div id="hint"><span></span></div></div>
+    <button class="float" id="fit" type="button" hidden>Fit paper</button>
+  </main>
+  <div id="pull"><section id="tray" hidden><div id="cols"></div><div id="size"><span id="dot"><b></b></span><input id="range" type="range" min="4" max="120" aria-label="Brush size"></div></section></div>
+  <div id="tools" role="group" aria-label="Tools">
+    <button type="button" data-tool="ink" aria-label="Pen"><svg viewBox="0 0 24 24"><path d="M4 20c1-4 2-6 4-8L17 3l4 4-9 9c-2 2-4 3-8 4zM14 6l4 4"/></svg></button>
+    <button type="button" data-tool="col" aria-label="Colour marker"><svg viewBox="0 0 24 24"><path d="M8 14V7l8-4v11M6 14h12v3H6zM9 17v4h6v-4"/></svg></button>
+    <button type="button" data-tool="fill" aria-label="Fill"><svg viewBox="0 0 24 24"><path d="M11 3l9 9-7 7a2 2 0 0 1-3 0l-6-6a2 2 0 0 1 0-3zM4 12h15"/></svg></button>
+    <button type="button" data-tool="era" aria-label="Eraser"><svg viewBox="0 0 24 24"><path d="M8 20l-5-5a2 2 0 0 1 0-2L13 3l8 8-9 9zM8 8l8 8M8 20h13"/></svg></button>
+    <button type="button" id="mix" aria-label="Colour and size" aria-expanded="false"><b></b></button>
+    <button type="button" id="more" aria-label="More options"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="4"/></svg></button>
+  </div>
+  <div id="modes" role="group" aria-label="What is this drawing?"></div>
+  <div id="deck">
+    <button id="last" type="button" aria-label="Open the diary"></button>
+    <button id="shutter" type="button" aria-label="Keep this drawing in the diary"></button>
+    <div id="undos"><button id="undo" type="button" aria-label="Undo"><svg viewBox="0 0 24 24"><path d="M8 4L3 9l5 5M3 9h11a6 6 0 0 1 0 12h-4"/></svg></button><button id="redo" type="button" aria-label="Redo"><svg viewBox="0 0 24 24"><path d="M16 4l5 5-5 5M21 9H10a6 6 0 0 0 0 12h4"/></svg></button></div>
+  </div>
+</div>
+
+<div class="screen" id="book" hidden>
+  <header id="bar"><div><h1>Drawing diary</h1><button class="key main" id="back" type="button">Draw</button></div>
+    <div><input id="find" type="search" placeholder="Search your notes" aria-label="Search your notes"><button class="key" id="view" type="button">Calendar</button></div>
+    <div id="filters"></div></header>
+  <div id="pages"></div>
+</div>
+
+<dialog id="dev" aria-label="Your drawing"><div id="card"><img id="pic" alt="Your drawing"><textarea id="note" rows="2" maxlength="1500" aria-label="Note"></textarea><input id="place" maxlength="80" autocomplete="off" placeholder="Where were you? (optional)" aria-label="Place"><p id="when"></p><div id="kinds"></div></div>
+  <div class="acts"><p id="tell"></p><button class="go" id="post" type="button">Post to the website</button><button id="ok" type="button">Keep it to myself</button><button id="again" type="button">Keep drawing on it</button><button id="save" type="button">Save picture</button><button id="down" type="button" hidden>Take it off the website</button><button id="del" type="button">Delete</button></div></dialog>
+<dialog id="menu" aria-label="More options"><div>
+  <label class="row">Put a photo under the paper to trace<input id="photo" type="file" accept="image/*"></label>
+  <button class="row" id="untrace" type="button" hidden>Remove the photo</button>
+  <button class="row" id="steady" type="button"></button>
+  <button class="row" id="clear" type="button">Clear the paper</button>
+  <a class="row" href="diary.html">See the public diary</a>
+  <button class="row" id="link" type="button"></button>
+  <button class="row" id="mclose" type="button" style="border:0;font-weight:700">Close</button></div></dialog>
+<dialog id="setup" aria-labelledby="sh"><div><h2 id="sh">Connect to your website</h2>
+  <p>Posting needs a GitHub key that can only change this website. You make it once, and it stays in this browser.</p>
+  <ol><li><a id="make" target="_blank" rel="noopener">Open GitHub to make the key</a>. The name and the permission are already filled in.</li><li>Check that the resource owner is <b>epicurean-adventures</b>.</li><li>Under Repository access, choose <b>Only select repositories</b> and pick <b>epicurean-adventures.github.io</b>.</li><li>Tap <b>Generate token</b>, copy it and paste it here.</li></ol>
+  <form id="keyf"><input id="key" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub key"><p id="keymsg" role="alert"></p><button class="go" id="keygo">Connect</button><button type="button" id="keyno">Not now</button></form></div></dialog>
+<div id="toast" role="status" popover="manual"></div><div id="flash"></div>
+        <script src="js/draw-post.js"></script>
+        <script src="js/draw.js"></script>
+    </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Yunyi's drawing diary of small things she sees, thinks and discovers." />
+        <meta name="author" content="Yunyi" />
+        <title>Drawing Diary</title>
+        <!-- A standalone page: it does not load the site's navbar, sidebar or styles -->
+        <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+        <link href="css/diary.css" rel="stylesheet" />
+    </head>
+    <body>
+        <nav class="topbar" aria-label="Site">
+            <a href="index.html" data-i18n="bakery.back">Back to Epicurean Adventures</a>
+            <button id="lang-toggle" type="button">中文</button>
+        </nav>
+
+        <header>
+            <img src="projects/images/diary/camera.svg" alt="A yellow toy camera printing a drawing of a cat" />
+            <div>
+                <h1 data-i18n="diary.title">Drawing Diary</h1>
+                <p data-i18n="diary.intro">This works like a camera, but Yunyi draws the picture. She keeps small things here that she sees, thinks about or discovers.</p>
+                <!-- Shown only in a browser that is connected for posting -->
+                <a class="button" id="draw" href="draw.html" data-i18n="diary.draw" hidden>Draw something</a>
+            </div>
+        </header>
+
+        <main>
+            <div id="kinds"></div>
+            <p id="status" data-i18n="diary.loading">Developing the film...</p>
+            <div id="days"></div>
+        </main>
+
+        <footer>&copy; 2026 <a href="index.html">Epicurean Adventures</a></footer>
+        <script src="js/i18n.js"></script>
+        <script src="js/diary.js"></script>
+    </body>
+</html>
