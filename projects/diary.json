@@ -1,4 +1,13 @@
 {
  "updated": "2026-12-27",
- "entries": []
+ "entries": [
+  {
+   "id": "peaches-sleeping",
+   "date": "2026-12-27",
+   "kind": "look",
+   "text": "Peaches sleeping on top of me",
+   "place": "couch",
+   "drawing": "projects/images/diary/peaches-sleeping/drawing.png"
+  }
+ ]
 }
