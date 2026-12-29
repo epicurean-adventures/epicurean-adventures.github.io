@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "entries": [
+  {
+   "id": "rum-raisin-ice-cream",
+   "date": "2026-12-29",
+   "kind": "look",
+   "text": "I'm making rum raisin ice cream",
+   "place": "Kitchen",
+   "drawing": "projects/images/diary/rum-raisin-ice-cream/drawing.png"
+  },
   {
    "id": "peaches-sleeping",
    "date": "2026-12-27",
