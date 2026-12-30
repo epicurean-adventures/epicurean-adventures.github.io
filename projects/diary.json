@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "entries": [
+  {
+   "id": "peaches-cleaning-her-face",
+   "date": "2026-12-29",
+   "kind": "look",
+   "text": "Peaches cleaning her little face",
+   "place": "Couch",
+   "drawing": "projects/images/diary/peaches-cleaning-her-face/drawing.png"
+  },
   {
    "id": "rum-raisin-ice-cream",
    "date": "2026-12-29",
